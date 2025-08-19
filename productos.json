@@ -1,0 +1,69 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Laptop Gamer Pro",
+      "precio": 1299990,
+      "stock": 15,
+      "imagen": "./assets/img/LaptopGamerPro.jpg",
+      "categoria": "Computación"
+    },
+    {
+      "id": 2,
+      "nombre": "Smartphone Ultra",
+      "precio": 699990,
+      "stock": 8,
+      "imagen": "./assets/img/SmartphoneUltra.jpg",
+      "categoria": "Móviles"
+    },
+    {
+      "id": 3,
+      "nombre": "Monitor 4K 27''",
+      "precio": 299990,
+      "stock": 3,
+      "imagen": "./assets/img/Monitor4K27.jpg",
+      "categoria": "Monitores"
+    },
+    {
+      "id": 4,
+      "nombre": "Teclado Mecánico RGB",
+      "precio": 49990,
+      "stock": 0,
+      "imagen": "./assets/img/TecladoMecanicoRGB.jpg",
+      "categoria": "Periféricos"
+    },
+    {
+      "id": 5,
+      "nombre": "Mouse Inalámbrico",
+      "precio": 29990,
+      "stock": 1,
+      "imagen": "./assets/img/MouseInalambrico.jpg",
+      "categoria": "Periféricos"
+    },
+    {
+      "id": 6,
+      "nombre": "Auriculares Bluetooth",
+      "precio": 89990,
+      "stock": 12,
+      "imagen": "./assets/img/AuricularesBluetooth.jpg",
+      "categoria": "Audio"
+    },
+    {
+      "id": 7,
+      "nombre": "Tablet 10'' Pro",
+      "precio": 399990,
+      "stock": 5,
+      "imagen": "./assets/img/Tablet10Pro.jpg",
+      "categoria": "Tablets"
+    },
+    {
+      "id": 8,
+      "nombre": "Impresora Multifuncional",
+      "precio": 149990,
+      "stock": 0,
+      "imagen": "./assets/img/ImpresoraMultifuncional.jpg",
+      "categoria": "Impresión"
+    }
+  ]
+}
+
